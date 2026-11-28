@@ -26,6 +26,15 @@ Run each case with a clean Chrome profile on each build. Unless specified, begin
 
 The boundary cases read the browser's validity state for the cart quantity input. The comparison uses the standard build's displayed 1 to 99 range and the [upstream update-cart validation](https://github.com/testsmith-io/practice-software-testing/blob/main/sprint5/API/app/Http/Controllers/CartController.php). The cases exercise the UI field constraint.
 
+## Cart operations and quantity verification
+
+1. Start with a fresh browser profile. Open Combination Pliers, add one, and open the cart. Confirm that the product row shows quantity 1 for CART-01.
+2. For CART-02, record the one-item total, enter 2, and leave the field. Check that the new total is double the starting total. Both builds recorded $14.15 and $28.30.
+3. For CART-03, use a fresh one-item cart and click its remove control. Check both the product row and the **Proceed to checkout** action. The standard run removed both, while the seeded run retained both. [TS-005](../04_Defect_Reports/Toolshop-Defects.md#ts-005)
+4. For BVA-01 through BVA-06, start with a fresh one-item cart for each value. Record the entered value, the field's minimum and maximum, and native validity before leaving the field. The recorded limits were 1–99 on the standard build and 0–10 on the seeded build. The decisions for 0, 98, and 99 differed and are grouped under [TS-006](../04_Defect_Reports/Toolshop-Defects.md#ts-006).
+
+A timeout while adding the item blocks the setup for a boundary case. The standard run's BVA-03 and BVA-04 outcomes come from fresh-session retries after those setup timeouts. [Cart screenshots](../07_Screenshots/README.md) · [Standard retry record](../03_Test_Execution/evidence/standard-retry.json)
+
 ## Sign-in decision table
 
 | Condition or action | AUTH-01 | AUTH-02 | AUTH-03 |
