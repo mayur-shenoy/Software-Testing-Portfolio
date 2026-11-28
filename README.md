@@ -110,15 +110,13 @@ The suite uses Selenium Manager to resolve the Chrome driver. Pytest returns a n
 
 The [conclusion](Conclusion.md) summarises what the paired runs demonstrate and where the evidence ends.
 
-## Team contributions and responsibilities
+## Team
 
 **Faculty guide** · Mrs. Kavya K S, Assistant Professor
 
-Mayur set up the GitHub portfolio and selected Toolshop. Each member has an area to verify and present during the viva.
-
-| Student | GitHub | Assigned responsibility |
-| --- | --- | --- |
-| Mayur P Shenoy | [mayur-shenoy](https://github.com/mayur-shenoy) | Test plan, scope, and catalogue checks, including search, sorting, and navigation labels. |
-| Manjunath Patil | [Manjunath3155](https://github.com/Manjunath3155) | Cart operations and quantity boundaries, including the evidence for item removal and quantity validation. |
-| Nishant Pai | [Nishpai](https://github.com/Nishpai) | Customer sign-in and checkout through billing, including the decision table and state-transition checks. |
-| Devesh Jha | [DeveshJha-00](https://github.com/DeveshJha-00) | Defect reproduction steps, paired screenshots, and the reported execution totals. |
+| Student | GitHub |
+| --- | --- |
+| Mayur P Shenoy | [mayur-shenoy](https://github.com/mayur-shenoy) |
+| Manjunath Patil | [Manjunath3155](https://github.com/Manjunath3155) |
+| Nishant Pai | [Nishpai](https://github.com/Nishpai) |
+| Devesh Jha | [DeveshJha-00](https://github.com/DeveshJha-00) |
