@@ -116,11 +116,9 @@ The [conclusion](Conclusion.md) summarises what the paired runs demonstrate and 
 
 Mayur set up the GitHub portfolio and selected Toolshop. Each member has an area to verify and present during the viva.
 
-The linked commits document the verification work for each assigned area. All four commits were authored by `mayur-shenoy`.
-
-| Student | GitHub | Assigned responsibility | Verification commit |
-| --- | --- | --- | --- |
-| Mayur P Shenoy | [mayur-shenoy](https://github.com/mayur-shenoy) | Test plan, scope, and catalogue checks, including search, sorting, and navigation labels. | [Catalogue verification](https://github.com/mayur-shenoy/Software-Testing-Portfolio/commit/39e0b892da231c66e7860aef3d6b372a7585da93) |
-| Manjunath Patil | [Manjunath3155](https://github.com/Manjunath3155) | Cart operations and quantity boundaries, including the evidence for item removal and quantity validation. | [Cart and quantity checks](https://github.com/mayur-shenoy/Software-Testing-Portfolio/commit/27c2bd79da87fc5876bc18b752e3e573ded441dd) |
-| Nishant Pai | [Nishpai](https://github.com/Nishpai) | Customer sign-in and checkout through billing, including the decision table and state-transition checks. | [Sign-in and billing checks](https://github.com/mayur-shenoy/Software-Testing-Portfolio/commit/eb16fa902a1814908a225970572a402352934961) |
-| Devesh Jha | [DeveshJha-00](https://github.com/DeveshJha-00) | Defect reproduction steps, paired screenshots, and the reported execution totals. | [Defect evidence and results](https://github.com/mayur-shenoy/Software-Testing-Portfolio/commit/55af5fac6b8965c10376d3bc7b1c42da3d403f0e) |
+| Student | GitHub | Assigned responsibility |
+| --- | --- | --- |
+| Mayur P Shenoy | [mayur-shenoy](https://github.com/mayur-shenoy) | Test plan, scope, and catalogue checks, including search, sorting, and navigation labels. |
+| Manjunath Patil | [Manjunath3155](https://github.com/Manjunath3155) | Cart operations and quantity boundaries, including the evidence for item removal and quantity validation. |
+| Nishant Pai | [Nishpai](https://github.com/Nishpai) | Customer sign-in and checkout through billing, including the decision table and state-transition checks. |
+| Devesh Jha | [DeveshJha-00](https://github.com/DeveshJha-00) | Defect reproduction steps, paired screenshots, and the reported execution totals. |
