@@ -6,9 +6,17 @@ Can a shopper find the right product, sign in, and trust what the cart shows at 
 
 [Word report](06_Test_Reports/Toolshop%20Software%20Testing%20Report.docx) · [Execution log](03_Test_Execution/Toolshop-Execution.md) · [Defect reports](04_Defect_Reports/Toolshop-Defects.md) · [Run the suite](#run-the-suite)
 
+## Problem statement
+
+An online storefront needs to give shoppers accurate product results and keep the cart consistent with their actions. Reversed price sorting can hide lower-priced tools. Unclear sign-in feedback makes it harder to correct a form, and a failed removal can leave an unwanted item in the cart.
+
+This project tests whether the same customer actions produce the expected results across Toolshop's two Sprint 5 deployments. Each case records the action, the expected response, and the observed response, making it possible to reproduce a discrepancy from the portfolio.
+
 ## Application under test
 
-Toolshop is a practice storefront for choosing tools and taking them through checkout. The hosted application uses Angular 20 with Bootstrap 5, a Laravel 12 API on PHP 8.3, and MariaDB 10.6. Selenium drives Chrome through the customer interface and checks visible feedback and browser input validity. [Toolshop source](https://github.com/testsmith-io/practice-software-testing) · [Architecture and hosted versions](https://github.com/testsmith-io/practice-software-testing/blob/main/docs/README.md)
+Toolshop Sprint 5 is the demo storefront hosted by Testsmith on **Practice Software Testing**. The public homepage opens directly to the tool catalogue, where visitors can browse product cards, search by name, select categories, and sort by price. A shopper can open a product, add it to the cart, and continue through sign-in, billing, and payment. Our Selenium cases use **Combination Pliers** as the common cart fixture and follow the guest checkout through billing.
+
+The hosted application uses Angular 20 with Bootstrap 5, a Laravel 12 API on PHP 8.3, and MariaDB 10.6. Selenium drives Chrome through the customer interface and checks visible feedback and browser input validity. [Toolshop source](https://github.com/testsmith-io/practice-software-testing) · [Architecture and hosted versions](https://github.com/testsmith-io/practice-software-testing/blob/main/docs/README.md)
 
 | Deployment | How the portfolio uses it |
 | --- | --- |
@@ -102,13 +110,15 @@ The suite uses Selenium Manager to resolve the Chrome driver. Pytest returns a n
 
 The [conclusion](Conclusion.md) summarises what the paired runs demonstrate and where the evidence ends.
 
-## Team
+## Team contributions and responsibilities
 
 **Faculty guide** · Mrs. Kavya K S, Assistant Professor
 
-| Student | GitHub |
-| --- | --- |
-| Mayur P Shenoy | [mayur-shenoy](https://github.com/mayur-shenoy) |
-| Manjunath Patil | [Manjunath3155](https://github.com/Manjunath3155) |
-| Nishant Pai | [Nishpai](https://github.com/Nishpai) |
-| Devesh Jha | [DeveshJha-00](https://github.com/DeveshJha-00) |
+Mayur set up the GitHub portfolio and selected Toolshop. Each member has an area to verify and present during the viva.
+
+| Student | GitHub | Assigned responsibility |
+| --- | --- | --- |
+| Mayur P Shenoy | [mayur-shenoy](https://github.com/mayur-shenoy) | Test plan, scope, and catalogue checks, including search, sorting, and navigation labels. |
+| Manjunath Patil | [Manjunath3155](https://github.com/Manjunath3155) | Cart operations and quantity boundaries, including the evidence for item removal and quantity validation. |
+| Nishant Pai | [Nishpai](https://github.com/Nishpai) | Customer sign-in and checkout through billing, including the decision table and state-transition checks. |
+| Devesh Jha | [DeveshJha-00](https://github.com/DeveshJha-00) | Defect reproduction steps, paired screenshots, and the reported execution totals. |
