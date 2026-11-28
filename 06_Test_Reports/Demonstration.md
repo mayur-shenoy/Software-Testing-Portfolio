@@ -14,9 +14,9 @@
 
 | Team member | Verification work |
 | --- | --- |
-| Mayur P Shenoy | Check the test plan's scope and run the catalogue cases. |
-| Manjunath Patil | Rerun the cart and boundary-value cases and verify the resulting evidence. |
-| Nishant Pai | Rerun sign-in and checkout, then verify the decision table and state diagram. |
-| Devesh Jha | Review the recorded defects against the screenshots and verify the execution totals. |
+| Mayur P Shenoy | Check the plan scope and run the [catalogue verification](../01_Test_Plan/Toolshop-Test-Plan.md#catalogue-verification). |
+| Manjunath Patil | Rerun the [cart and quantity verification](../02_Test_Case_Design/Toolshop-Test-Cases.md#cart-operations-and-quantity-verification). |
+| Nishant Pai | Rerun [sign-in and checkout through billing](../05_Test_Automation/README.md#sign-in-and-billing-verification). |
+| Devesh Jha | Use the [defect evidence map](../07_Screenshots/README.md#defect-evidence-map) to review screenshots and reconcile execution totals. |
 
 After a member runs their checks, they can commit their verified notes, revised cases, or new evidence from their own GitHub account.
