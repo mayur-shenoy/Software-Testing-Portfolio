@@ -21,7 +21,7 @@ The suite stops before payment or order submission. Admin features, registration
 - Baseline and comparison are the two hosted [Toolshop sprint builds](https://github.com/testsmith-io/practice-software-testing/blob/main/docs/README.md).
 - Chrome in headless mode on Windows with Selenium WebDriver and pytest. Each case gets a clean browser profile.
 - Combination Pliers is the common catalogue fixture. A deliberately unmatched search token exercises the empty-results state. Use the published demo customer for sign-in and synthetic or prefilled address fields.
-- Requests run sequentially during interactive functional testing. No payment or order is submitted.
+- Cases run sequentially within each target environment. No payment or order is submitted.
 
 ## Execution and reporting rules
 

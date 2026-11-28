@@ -1,0 +1,23 @@
+{
+  "environment": "standard",
+  "base_url": "https://practicesoftwaretesting.com/",
+  "started_at": "2026-11-28T20:31:33+05:30",
+  "finished_at": "2026-11-28T20:31:49+05:30",
+  "pytest_exit_code": 0,
+  "cases": [
+    {
+      "case": "BVA-03",
+      "status": "PASS",
+      "observed": "Entered 2; field value 2; range 1 to 99; valid=True.",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "BVA-04",
+      "status": "PASS",
+      "observed": "Entered 98; field value 98; range 1 to 99; valid=True.",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    }
+  ]
+}

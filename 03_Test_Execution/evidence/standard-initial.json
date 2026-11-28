@@ -1,0 +1,142 @@
+{
+  "environment": "standard",
+  "base_url": "https://practicesoftwaretesting.com/",
+  "started_at": "2026-11-28T20:28:30+05:30",
+  "finished_at": "2026-11-28T20:31:18+05:30",
+  "pytest_exit_code": 1,
+  "cases": [
+    {
+      "case": "CAT-01",
+      "status": "PASS",
+      "observed": "Search returned 1 visible result(s): Combination Pliers.",
+      "evidence": "07_Screenshots/standard/CAT-01.png",
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "CAT-02",
+      "status": "PASS",
+      "observed": "0 product cards. Message: 0 products found for 'stportfolio-no-match-7231'",
+      "evidence": "07_Screenshots/standard/CAT-02.png",
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "CAT-03",
+      "status": "PASS",
+      "observed": "9 visible prices: $3.55, $3.95, $4.65, $4.92, $5.55, $6.25, $7.23, $7.99, $9.17.",
+      "evidence": "07_Screenshots/standard/CAT-03.png",
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "CAT-04",
+      "status": "PASS",
+      "observed": "Contact navigation: 'Contact'. Search button: 'Search'.",
+      "evidence": "07_Screenshots/standard/CAT-04.png",
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "CAT-05",
+      "status": "PASS",
+      "observed": "Visible category links: Hand Tools, Power Tools, Other, Special Tools, Rentals.",
+      "evidence": "07_Screenshots/standard/CAT-05.png",
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "AUTH-01",
+      "status": "PASS",
+      "observed": "The demo customer reached the account route at https://practicesoftwaretesting.com/account.",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "AUTH-02",
+      "status": "PASS",
+      "observed": "Login form visible: True. Feedback: Invalid email or password.",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "AUTH-03",
+      "status": "PASS",
+      "observed": "Login remained open: True. Feedback: Email is required | Password is required.",
+      "evidence": "07_Screenshots/standard/AUTH-03.png",
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "CART-01",
+      "status": "PASS",
+      "observed": "Cart contains 'Combination Pliers' at quantity 1.",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "CART-02",
+      "status": "PASS",
+      "observed": "Initial cart total $14.15; quantity set to 2; displayed cart total $28.30.",
+      "evidence": "07_Screenshots/standard/CART-02.png",
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "CART-03",
+      "status": "PASS",
+      "observed": "Product row visible after removal: False. Checkout action visible: False.",
+      "evidence": "07_Screenshots/standard/CART-03.png",
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "BVA-01",
+      "status": "PASS",
+      "observed": "Entered 0; field value 0; range 1 to 99; valid=False.",
+      "evidence": "07_Screenshots/standard/BVA-01.png",
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "BVA-02",
+      "status": "PASS",
+      "observed": "Entered 1; field value 1; range 1 to 99; valid=True.",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "BVA-03",
+      "status": "BLOCKED",
+      "observed": "Message: add-to-cart Stacktrace: Symbols not available. Dumping unresolved backtrace: (No symbol) [0x7ff618d90f05] (No symbol) [0x7ff618c91db0] (No symbol) [0x7ff618b13433] (No symbol) [0x7ff619355ff1] (No symbol) [0x7ff61935624c] (No symbol) [0x7ff619384647] (No symbol) [0x7ff618b45b01] (No symbol)",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "BVA-04",
+      "status": "BLOCKED",
+      "observed": "Message: add-to-cart Stacktrace: Symbols not available. Dumping unresolved backtrace: (No symbol) [0x7ff618d90f05] (No symbol) [0x7ff618c91db0] (No symbol) [0x7ff618b13433] (No symbol) [0x7ff619355ff1] (No symbol) [0x7ff61935624c] (No symbol) [0x7ff619384647] (No symbol) [0x7ff618b45b01] (No symbol)",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "BVA-05",
+      "status": "PASS",
+      "observed": "Entered 99; field value 99; range 1 to 99; valid=True.",
+      "evidence": "07_Screenshots/standard/BVA-05.png",
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "BVA-06",
+      "status": "PASS",
+      "observed": "Entered 100; field value 100; range 1 to 99; valid=False.",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "CHK-01",
+      "status": "PASS",
+      "observed": "Cart > sign-in form > authenticated continue action > billing form with city field.",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    },
+    {
+      "case": "CHK-02",
+      "status": "PASS",
+      "observed": "Billing form visible after attempting to continue with blank city: True. Continue enabled with blank city: False.",
+      "evidence": null,
+      "browser": "158.0.8127.38"
+    }
+  ]
+}
