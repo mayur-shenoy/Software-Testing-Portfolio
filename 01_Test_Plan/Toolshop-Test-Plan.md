@@ -27,6 +27,18 @@ The suite stops before payment or order submission. Admin features, registration
 
 Start when each demo can display product cards and the Chrome driver can launch. Mark an asserted functional mismatch as a failure. An unavailable target, broken fixture, or unconfirmed state is blocked and requires a rerun. Archive run logs and attach a screenshot to each reproducible defect where available. Finish when both builds have recorded outcomes and each reported defect has a case ID, expected and observed results, and reproduction steps.
 
+## Catalogue verification
+
+Open the English catalogue on each build and confirm Combination Pliers is available. Run every check in a fresh browser session. Wait for the search or sort to complete before reading the result count or product cards.
+
+| Cases | Compare across both builds |
+| --- | --- |
+| CAT-01, CAT-02 | For a known query, record whether the exact product appears. Other related results can differ between builds. For the unmatched query, record the zero-result message and the absence of product cards. |
+| CAT-03 | Select **Price (Low - High)** and record the visible prices in display order. Check each adjacent pair for nondecreasing order so the result remains useful if catalogue prices change. |
+| CAT-04, CAT-05 | Record the exact Contact and Search labels, then inspect the Categories menu for readable names. Capture the menu while it is open. |
+
+The recorded run matched Combination Pliers on both builds, even though the standard build returned one card and the seeded build returned four. The sorting and label comparisons account for TS-001 through TS-003. [Case catalogue](../02_Test_Case_Design/Toolshop-Test-Cases.md) · [Recorded execution](../03_Test_Execution/Toolshop-Execution.md)
+
 ## Risks
 
 Hosted builds and seed data can change. Record the title and date, require the catalogue fixture before dependent actions, and compare the same case on both builds. Scope statements about a feature to the tested data and environment.
