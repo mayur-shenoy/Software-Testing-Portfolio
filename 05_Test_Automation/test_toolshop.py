@@ -97,7 +97,7 @@ def cart_quantity(browser, quantity, record, capture=False):
 def test_cat_01_matching_query(browser, target, record):
     home(browser, target)
     search(browser, PRODUCT)
-    visible(browser, "search-result-count")
+    WebDriverWait(browser, 12).until(condition.presence_of_element_located(locator("search_completed")))
     names = text_values(browser, "product-name")
     record(f"Search returned {len(names)} visible result(s): {', '.join(names)}.", capture=True)
     assert PRODUCT in names
@@ -106,6 +106,7 @@ def test_cat_01_matching_query(browser, target, record):
 def test_cat_02_unmatched_query(browser, target, record):
     home(browser, target)
     search(browser, "stportfolio-no-match-7231")
+    WebDriverWait(browser, 12).until(condition.presence_of_element_located(locator("search_completed")))
     message = visible(browser, "search-result-count").text
     names = text_values(browser, "product-name")
     record(f"{len(names)} product cards. Message: {message}", capture=True)
